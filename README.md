@@ -4,6 +4,16 @@
   <a href="https://pronouns.cc/@Rip_Cat" target="_blank">𝙋𝙧𝙤𝙣𝙤𝙪𝙨.𝙘𝙘</a>󠁳󠁳
   ୨୧  <a href="https://ripcat.atabook.org/" target="_blank">𝘼𝙩𝙖𝙗𝙤𝙤𝙠</a>  ୨୧  <a href="https://decomytree.net/t/NHdJyw" target="_blank">𝘿𝙚𝙘𝙤 𝙢𝙮 𝙩𝙧𝙚𝙚</a> 
 <div align="left"> 
+<img src="https://i.pinimg.com/736x/5f/40/e4/5f40e47929406bee10f45343c0274f32.jpg" width="500" align="left">
+
+<p align="center">
+
+${\color{#C1BCBD}\textsf{Call}}$ ${\color{#AA8D98}\textsf{me}}$ ${\color{#936682}\textsf{Ripcat}}$ ${\color{#7C4475}\textsf{or}}$ ${\color{#5D2965}\textsf{maybe}}$ ${\color{#39154E}\textsf{just}}$ ${\color{#190736}\textsf{cat✩‧₊˚}}$
+
+</p>
+
+<br clear="left">
+
 
 <p align="left">
   <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> &lt;----------wemmbu's corner
