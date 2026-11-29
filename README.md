@@ -35,6 +35,7 @@ ${\color{#C1BCBD}\textsf{Call}}$ ${\color{#AA8D98}\textsf{me}}$ ${\color{#936682
   <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> &lt;----------wemmbu's corner
 </p>
 <div align="Center">
+wip
 <details>
   <summary style="display: inline-block; cursor: pointer;">Click here :] </summary>
  
@@ -52,13 +53,5 @@ ${\color{#C1BCBD}\textsf{Call}}$ ${\color{#AA8D98}\textsf{me}}$ ${\color{#936682
 
  <br>ㅤ
 ㅤ[@W3mmby](https://github.com/W3mmby)ㅤ [@fl0wtives](https://github.com/fl0wtives) <------ Also me
-<details>
-<img src="LINK_ANH" width="200" align="left">
 
-<p align="center">
 
-${\color{#f58fb0}\textsf{♡ dòng chữ 1}}$
-
-</p>
-
-<br clear="left">
