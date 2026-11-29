@@ -2,6 +2,6 @@
 
 <a href="https://pronouns.cc/@Rip_Cat" target="_blank">𝒫𝓇𝑜𝓃𝑜𝓊𝓈.𝒸𝒸</a>󠁳󠁳
   ୨୧  <a href="https://ripcat.atabook.org/" target="_blank">𝒜𝓉𝒶𝒷𝑜𝑜𝓀</a>  ୨୧  <a href="https://decomytree.net/t/NHdJyw" target="_blank">𝒟𝑒𝒸𝑜 𝓂𝓎 𝓉𝓇𝑒𝑒</a> 
-
+<div align="left"> 
   <img width="280" height="246" alt="1000006941" src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" />
     
