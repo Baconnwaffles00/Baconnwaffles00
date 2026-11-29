@@ -7,7 +7,7 @@
 <img src="https://i.pinimg.com/736x/5f/40/e4/5f40e47929406bee10f45343c0274f32.jpg" width="500" align="left">
 
 <p align="center">
-${\color{#C1BCBD}\textsf{Call}}$ ${\color{#AA8D98}\textsf{me}}$ ${\color{#936682}\textsf{Ripcat}}$ ${\color{#7C4475}\textsf{or}}$ ${\color{#5D2965}\textsf{maybe}}$ ${\color{#39154E}\textsf{just}}$ ${\color{#190736}\textsf{cat✩‧₊˚}}$
+${\color{#BCB8BD}\textsf{Call}}$ ${\color{#BDA5CB}\textsf{me}}$ ${\color{#AE8ED9}\textsf{Ripcat}}$ ${\color{#8D72E7}\textsf{or}}$ ${\color{#5652F5}\textsf{maybe}}$ ${\color{#2C50FF}\textsf{just}}$ ${\color{#0360FF}\textsf{cat✩‧₊˚}}$
    
   
   <br>
