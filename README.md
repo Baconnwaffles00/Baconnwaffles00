@@ -8,7 +8,7 @@
 <p align="left">
   <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> &lt;----------wemmbu's corner
 </p>
-<div align="Right">
+<div align="Center">
 <details>
   <summary style="display: inline-block; cursor: pointer;">Click here :] </summary>
  
