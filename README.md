@@ -26,3 +26,13 @@
 
  <br>ㅤ
 ㅤ[@W3mmby](https://github.com/W3mmby)ㅤ [@fl0wtives](https://github.com/fl0wtives) <------ Also me
+<details>
+<img src="LINK_ANH" width="200" align="left">
+
+<p align="center">
+
+${\color{#f58fb0}\textsf{♡ dòng chữ 1}}$
+
+</p>
+
+<br clear="left">
