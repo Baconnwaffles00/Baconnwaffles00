@@ -7,8 +7,11 @@
 <p align="left">
   <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> &lt;----------wemmbu's corner
 </p>
-<div align="Right">
+<div align="Center">
 <details>
-  <summary style="display: inline-block; cursor: pointer;">hi</summary>
+  <summary style="display: inline-block; cursor: pointer;">Cool Guys</summary>
  
- 
+
+<br>
+
+ [ Ái ](https://github.com/itsKassie)ㅤ [ senji ](https://github.com/J1NIES3NJI)ㅤ [kei](https://github.com/Kesley-nya)ㅤ[jay](https://github.com/1V-HATER)ㅤ[Fei](https://github.com/100bottlesofglue)ㅤ[Ken](https://github.com/velsorianeveth)ㅤ[Ji](https://github.com/Mosttima)ㅤ[Rain](https://github.com/itrappedfan)ㅤ
