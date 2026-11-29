@@ -1,5 +1,3 @@
-<div align="center"> <img src="https://komarev.com/ghpvc/?username=Baconnwaffles00&label=◝(ᵔᗜᵔ)◜&color=d06c34&style=plastic&base=1000" />
+<div align="center"> <img src="https://komarev.com/ghpvc/?username=Baconnwaffles00&label=◝(ᵔᗜᵔ)◜&color=a051a5&style=plastic&base=1000" />
 
-Rmk soon ig
-
-IM LAZY
+ <a href="https://ripcat.atabook.org/" target="_blank">Atabook</a>󠀮󠀮󠀮󠀮󠀮ㅤ<a href="https://decomytree.net/t/NHdJyw" target="_blank">Deco my tree</a>  
