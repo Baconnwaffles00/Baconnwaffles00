@@ -7,7 +7,8 @@
 <p align="left">
   <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> &lt;----------wemmbu's corner
 </p>
-<div align="center">
+<div align="Right">
 <details>
   <summary style="display: inline-block; cursor: pointer;">hi</summary>
   
+${\color{#7fd8f0}\text{w}\color{#a8c8f0}\text{e}\color{#d0b8f0}\text{m}\color{#f0b0e0}\text{m}\color{#f7a1c4}\text{b}\color{#f58fb0}\text{u}}$
