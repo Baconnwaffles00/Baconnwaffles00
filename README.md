@@ -7,9 +7,9 @@
 <img src="https://i.pinimg.com/736x/5f/40/e4/5f40e47929406bee10f45343c0274f32.jpg" width="500" align="left">
 
 <p align="center">
-
 ${\color{#C1BCBD}\textsf{Call}}$ ${\color{#AA8D98}\textsf{me}}$ ${\color{#936682}\textsf{Ripcat}}$ ${\color{#7C4475}\textsf{or}}$ ${\color{#5D2965}\textsf{maybe}}$ ${\color{#39154E}\textsf{just}}$ ${\color{#190736}\textsf{cat✩‧₊˚}}$
-
+          
+             ${\color{#190736}\textsf{15+}}$
 </p>
 
 <br clear="left">
