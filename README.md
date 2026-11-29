@@ -8,8 +8,16 @@
 
 <p align="center">
 ${\color{#C1BCBD}\textsf{Call}}$ ${\color{#AA8D98}\textsf{me}}$ ${\color{#936682}\textsf{Ripcat}}$ ${\color{#7C4475}\textsf{or}}$ ${\color{#5D2965}\textsf{maybe}}$ ${\color{#39154E}\textsf{just}}$ ${\color{#190736}\textsf{cat✩‧₊˚}}$
-          
-             ${\color{#190736}\textsf{15+}}$
+   
+  
+  <br>
+  <br>
+  
+  
+  <td>      
+  ${\color{#7C4475}\textsf{15+}}$
+
+</td      
 </p>
 
 <br clear="left">
