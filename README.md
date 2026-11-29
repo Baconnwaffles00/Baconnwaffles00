@@ -7,9 +7,7 @@
 <p align="left">
   <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> &lt;----------wemmbu's corner
 </p>
-</p>
-
 <div align="center">
 <details>
-  <summary style="display: inline-block; cursor: pointer;">click4moots</summary>
+  <summary style="display: inline-block; cursor: pointer;">hi</summary>
   
