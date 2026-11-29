@@ -5,5 +5,5 @@
 <div align="left"> 
 
 <p align="Left">
-  <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="100" align="middle"> &lt;---------- <img src="https://img.shields.io/badge/-wemmbu-=b57edc?style=flat-square" align="middle">
+  <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="100" align="middle"> &lt;---------- wemmbu
 </p>
