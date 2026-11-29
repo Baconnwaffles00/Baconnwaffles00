@@ -16,7 +16,8 @@ ${\color{#C1BCBD}\textsf{Call}}$ ${\color{#AA8D98}\textsf{me}}$ ${\color{#936682
   
   <td>      
   ${\color{#7C4475}\textsf{15+}}$
-
+<p align="Down">
+    <img src="https://i.pinimg.com/736x/83/3b/ea/833beabe9eb776af8d0839bfdefda65a.jpg" width="50" align="middle"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=+Proxima+Nova&pause=1000&color=953ECA80&width=300&height=30&lines=Hey+egg;Why+is+the+sea+glowing%3F" alt="Typing SVG" align="middle"></a>
 </td      
 </p>
 
