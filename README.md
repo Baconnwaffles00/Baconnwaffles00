@@ -14,4 +14,4 @@
 
 <br>
 
- [ Ái ](https://github.com/itsKassie)ㅤ [ senji ](https://github.com/J1NIES3NJI)ㅤ [kei](https://github.com/Kesley-nya)ㅤ[jay](https://github.com/1V-HATER)ㅤ[Fei](https://github.com/100bottlesofglue)ㅤ[Ken](https://github.com/velsorianeveth)ㅤ[Ji](https://github.com/Mosttima)ㅤ[Rain](https://github.com/itrappedfan)ㅤ
+ [ Ái ](https://github.com/itsKassie)ㅤ [ Senji ](https://github.com/J1NIES3NJI)ㅤ [Kei](https://github.com/Kesley-nya)ㅤ[Jay](https://github.com/1V-HATER)ㅤ[Fei](https://github.com/100bottlesofglue)ㅤ[Ken](https://github.com/velsorianeveth)ㅤ[Ji](https://github.com/Mosttima)ㅤ[Rain](https://github.com/itrappedfan)ㅤ
