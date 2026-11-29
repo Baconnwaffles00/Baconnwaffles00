@@ -5,6 +5,7 @@
 <div align="left"> 
 
 <p align="left">
-<img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="100" align="middle"> ${\raise{1.5em}{\longleftarrow\ \color{#7fd8f0}\textsf{w}\color{#a8c8f0}\textsf{e}\color{#d0b8f0}\textsf{m}\color{#f0b0e0}\textsf{m}\color{#f7a1c4}\textsf{b}\color{#f58fb0}\textsf{u}}}$
-
+<p align="center">
+  <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> &lt;---------- wemmbu
+</p>
 </p>
