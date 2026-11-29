@@ -5,7 +5,7 @@
 <div align="left"> 
 
 <p align="left">
-  <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="100">
+  <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="200">
 </p>
 
 <p align="left">
