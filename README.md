@@ -11,6 +11,4 @@
 <details>
   <summary style="display: inline-block; cursor: pointer;">hi</summary>
  
-    [@sundialduo](https://github.com/sundialduo) [@lampurrt](https://github.com/lampurrt) [@yourlocalwalmartmeow](https://github.com/yourlocalwalmartmeow) [@evboMC](https://github.com/evboMC) [@CagedPiranha](https://github.com/CagedPiranha) [@spacebombed](https://github.com/spacebombed) [@avenueq](https://github.com/avenueq) [@pawnresearch](https://github.com/pawnresearch) [@deepaffection](https://github.com/deepaffection) [@tirgery123](https://github.com/tirgery123) [@5uguru](https://github.com/5uguru) [@puplexis](https://github.com/puplexis) [@emariyaoi](https://github.com/emariyaoi) and tysm [@pt-awards](https://github.com/pt-awards) [@pt-walk-of-fame](https://github.com/pt-walk-of-fame) [@prettyponycollector](https://github.com/prettyponycollector)
-</details>
-</div>
+ 
