@@ -7,7 +7,7 @@
 <img src="https://i.pinimg.com/736x/5f/40/e4/5f40e47929406bee10f45343c0274f32.jpg" width="450" align="left">
 
 <p align="center">
-${\color{#7181c8}\textsf{C}\color{#7686ca}\textsf{a}\color{#7c8bcd}\textsf{l}\color{#8291d0}\textsf{l}}$ ${\color{#8f98d3}\textsf{m}\color{#9ca0d7}\textsf{e}}$ ${\color{#a6a6da}\textsf{R}\color{#ababdc}\textsf{i}\color{#a9b3e2}\textsf{p}\color{#a8bde9}\textsf{c}\color{#adc8f0}\textsf{a}\color{#b7d3f4}\textsf{t}}$ ${\color{#c9d0f2}\textsf{o}\color{#dbcff0}\textsf{r}}$ ${\color{#e8d0ef}\textsf{m}\color{#f1cfed}\textsf{a}\color{#e5d0f0}\textsf{y}\color{#d2cff2}\textsf{b}\color{#bed2f3}\textsf{e}}$ ${\color{#b7d3f4}\textsf{j}\color{#a9bfea}\textsf{u}\color{#9cabdf}\textsf{s}\color{#8f98d3}\textsf{t}}$ ${\color{#8290d0}\textsf{c}\color{#7889cc}\textsf{a}\color{#7181c8}\textsf{t}\text{✩‧₊˚}}$
+${\color{#a89fd0}\textsf{C}\color{#a7a1d0}\textsf{a}\color{#a6a2d1}\textsf{l}\color{#a6a4d1}\textsf{l}}$ ${\color{#a5a5d1}\textsf{m}\color{#a4a7d2}\textsf{e}}$ ${\color{#a3a8d2}\textsf{R}\color{#a3aad3}\textsf{i}\color{#a2abd3}\textsf{p}\color{#a1add3}\textsf{c}\color{#a0afd4}\textsf{a}\color{#a0b0d4}\textsf{t}}$ ${\color{#9fb2d4}\textsf{o}\color{#9eb3d5}\textsf{r}}$ ${\color{#9db5d5}\textsf{m}\color{#9db6d5}\textsf{a}\color{#9cb8d6}\textsf{y}\color{#9bbad6}\textsf{b}\color{#9abbd6}\textsf{e}}$ ${\color{#9abdd7}\textsf{j}\color{#99bed7}\textsf{u}\color{#98c0d8}\textsf{s}\color{#97c1d8}\textsf{t}}$ ${\color{#97c3d8}\textsf{c}\color{#96c4d9}\textsf{a}\color{#95c6d9}\textsf{t}\text{✩‧₊˚}}$
   <br>
   <br>
   
@@ -28,7 +28,7 @@ ${\color{#7181c8}\textsf{C}\color{#7686ca}\textsf{a}\color{#7c8bcd}\textsf{l}\co
 
 <br clear="left">
 <p align="Left">
-${\tiny\textsf{\color{#7181c8}A\color{#7787cb}r\color{#7d8dce}t\ \color{#8f98d3}b\color{#a0a3d8}y\ \color{#ababdc}@\color{#a9b5e3}t\color{#a8bfea}r\color{#b0c8ee}a\color{#b7d3f4}p\color{#c8d0f0}q\color{#d9cdee}u\color{#e6ceee}e\color{#f1cfed}e\color{#e6cfee}n\color{#d3cfef}o\color{#bfd0f1}w\color{#b7d3f4}e\color{#a8bfea}n\ \color{#a0a3d8}o\color{#8f98d3}n\ \color{#7181c8}X}}$
+${\tiny\textsf{\color{#a89fd0}A\color{#a7a1d0}r\color{#a6a3d1}t\ \color{#a5a5d1}b\color{#a4a6d2}y\ \color{#a3a8d2}@\color{#a3aad3}t\color{#a2acd3}r\color{#a1aed3}a\color{#a0b0d4}p\color{#9fb2d4}q\color{#9eb3d5}u\color{#9db5d5}e\color{#9cb7d6}e\color{#9bb9d6}n\color{#9abbd6}o\color{#9abdd7}w\color{#99bfd7}e\color{#98c0d8}n\ \color{#97c2d8}o\color{#96c4d9}n\ \color{#95c6d9}X}}$
 
 <p align="left">
   <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> &lt;----------wemmbu's corner
@@ -36,7 +36,7 @@ ${\tiny\textsf{\color{#7181c8}A\color{#7787cb}r\color{#7d8dce}t\ \color{#8f98d3}
 <div align="Center">
 wip
 <details>
-  <summary style="display: inline-block; cursor: pointer;">Click here :]  ${\color{#D2C3F9}\textsf{15+}}$ </summary>
+  <summary style="display: inline-block; cursor: pointer;">${\color{#a89fd0}\textsf{C}\color{#a6a4d1}\textsf{l}\color{#a4a9d2}\textsf{i}\color{#a1aed3}\textsf{c}\color{#9fb2d4}\textsf{k}}$ ${\color{#9db6d5}\textsf{h}\color{#9bbad6}\textsf{e}\color{#99bed7}\textsf{r}\color{#97c2d8}\textsf{e}}$ ${\color{#95c6d9}\textsf{:]}}$</summary>
  
 
 <br>
