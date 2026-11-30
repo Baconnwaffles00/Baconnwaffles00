@@ -1,8 +1,9 @@
 <div align="center"> <img src="https://komarev.com/ghpvc/?username=Baconnwaffles00&label=Visitor&color=7a70b8&style=plastic&base=1000" />
 <img src="https://img.shields.io/github/followers/Baconnwaffles00?style=plastic&color=5b86b8&labelColor=555555&label=Follower" alt="GitHub followers">
 <br>
+  
   <a href="https://pronouns.cc/@Rip_Cat" target="_blank">𝙋𝙧𝙤𝙣𝙤𝙪𝙨.𝙘𝙘</a>󠁳󠁳
- ${\color{#AED7ED}\textsf{୨୧}}$ <a href="https://ripcat.atabook.org/" target="_blank">𝘼𝙩𝙖𝙗𝙤𝙤𝙠</a> ${\color{#989BBE}\textsf{୨୧}}$  <a href="https://decomytree.net/t/NHdJyw" target="_blank">𝘿𝙚𝙘𝙤 𝙢𝙮 𝙩𝙧𝙚𝙚</a> 
+ ${\color{#AED7ED}\textsf{୨୧}}$ <a href="https://ripcat.atabook.org/" target="_blank">𝘼𝙩𝙖𝙗𝙤𝙤𝙠</a>${\color{#989BBE}\textsf{୨୧}}$ <a href="https://decomytree.net/t/NHdJyw" target="_blank">𝘿𝙚𝙘𝙤 𝙢𝙮 𝙩𝙧𝙚𝙚</a> 
 <div align="left"> 
 <img src="https://i.pinimg.com/736x/5f/40/e4/5f40e47929406bee10f45343c0274f32.jpg" width="450" align="left">
 <br>
