@@ -33,6 +33,9 @@ ${\tiny\textsf{\color{#a89fd0}A\color{#a7a1d0}r\color{#a6a3d1}t\ \color{#a5a5d1}
 
 <p align="left">
  <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu_corner_pastel_gradient.png" height="16" align="middle">
+  <p align="center">
+  <video src="https://file.garden/akStvObSXmN6JcKv/From%20Klickpin.com-%20From%20beginner%20to%20obsessed%20Steal%20these%20fresh%20weekly%20reset%20ideas%20that%20help%20you%20get%20the%20look%20without%20the%20stress%20that%20balance%20trend.jpg" width="400" controls muted loop></video>
+</p>
    <div align="Center">
   <img src="https://file.garden/akStvObSXmN6JcKv/f39bdff2e271cd7031ee1c452404c56f741b6b51.gifv" width="50" align="middle">
 </p>
