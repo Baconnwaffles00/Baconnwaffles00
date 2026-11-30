@@ -39,6 +39,7 @@ ${\tiny\textsf{\color{#a89fd0}A\color{#a7a1d0}r\color{#a6a3d1}t\ \color{#a5a5d1}
   <br>
   <br>
  ${\Large\color{#a89fd0}\textsf{u}\color{#a7a1d0}\textsf{s}\color{#a6a3d1}\textsf{u}\color{#a5a5d1}\textsf{a}\color{#a4a7d2}\textsf{l}\color{#a3a9d2}\textsf{l}\color{#a2abd3}\textsf{y}}$ ${\Large\color{#a1add3}\textsf{a}\color{#a0afd4}\textsf{f}\color{#9fb1d4}\textsf{k}}$ ${\Large\color{#9eb4d5}\text{.✦ ݁˖}\color{#9db6d5}\textsf{c}\color{#9cb8d6}\textsf{+}\color{#9bbad6}\textsf{h}}$ ${\Large\color{#9abcd7}\textsf{f}\color{#99bed7}\textsf{r}\color{#98c0d8}\textsf{e}\color{#97c2d8}\textsf{e}\color{#96c4d9}\textsf{l}\color{#95c6d9}\textsf{y}}$
+  ────୨ৎ────
 <div align="left">
  <sup><sup><sup><sup><sup><sup><sup><sup><img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="90" align="middle"> <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu_corner_pastel_gradient.png" height="16" align="middle"></sup></sup></sup></sup>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="https://file.garden/akStvObSXmN6JcKv/Yuki_Isaac_ssspin.io_1796006643-ezgif.com-video-to-gif-converter.gif" width="350">
 </div>
