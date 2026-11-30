@@ -7,7 +7,7 @@
 <img src="https://i.pinimg.com/736x/5f/40/e4/5f40e47929406bee10f45343c0274f32.jpg" width="450" align="left">
 
 <p align="center">
-${\color{#7181c8}\textsf{C}\color{#7686ca}\textsf{a}\color{#7c8bcd}\textsf{l}\color{#8291d0}\textsf{l}}$&nbsp;&nbsp;${\color{#8f98d3}\textsf{m}\color{#9ca0d7}\textsf{e}}$&nbsp;&nbsp;${\color{#a6a6da}\textsf{R}\color{#ababdc}\textsf{i}\color{#a9b3e2}\textsf{p}\color{#a8bde9}\textsf{c}\color{#adc8f0}\textsf{a}\color{#b7d3f4}\textsf{t}}$&nbsp;&nbsp;${\color{#c9d0f2}\textsf{o}\color{#dbcff0}\textsf{r}}$&nbsp;&nbsp;${\color{#e8d0ef}\textsf{m}\color{#f1cfed}\textsf{a}\color{#e5d0f0}\textsf{y}\color{#d2cff2}\textsf{b}\color{#bed2f3}\textsf{e}}$&nbsp;&nbsp;${\color{#b7d3f4}\textsf{j}\color{#a9bfea}\textsf{u}\color{#9cabdf}\textsf{s}\color{#8f98d3}\textsf{t}}$&nbsp;&nbsp;${\color{#8290d0}\textsf{c}\color{#7889cc}\textsf{a}\color{#7181c8}\textsf{t}✩‧₊˚}$
+${\color{#7181c8}\textsf{C}\color{#7686ca}\textsf{a}\color{#7c8bcd}\textsf{l}\color{#8291d0}\textsf{l}}$ ${\color{#8f98d3}\textsf{m}\color{#9ca0d7}\textsf{e}}$ ${\color{#a6a6da}\textsf{R}\color{#ababdc}\textsf{i}\color{#a9b3e2}\textsf{p}\color{#a8bde9}\textsf{c}\color{#adc8f0}\textsf{a}\color{#b7d3f4}\textsf{t}}$ ${\color{#c9d0f2}\textsf{o}\color{#dbcff0}\textsf{r}}$ ${\color{#e8d0ef}\textsf{m}\color{#f1cfed}\textsf{a}\color{#e5d0f0}\textsf{y}\color{#d2cff2}\textsf{b}\color{#bed2f3}\textsf{e}}$ ${\color{#b7d3f4}\textsf{j}\color{#a9bfea}\textsf{u}\color{#9cabdf}\textsf{s}\color{#8f98d3}\textsf{t}}$ ${\color{#8290d0}\textsf{c}\color{#7889cc}\textsf{a}\color{#7181c8}\textsf{t}\text{✩‧₊˚}}$
   <br>
   <br>
   
