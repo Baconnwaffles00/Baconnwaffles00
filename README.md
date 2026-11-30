@@ -20,13 +20,13 @@ ${\color{#a89fd0}\textsf{C}\color{#a7a1d0}\textsf{a}\color{#a6a2d1}\textsf{l}\co
     <br>
     <br>
 <p align="Down">
-   &emsp;<img src="https://file.garden/akStvObSXmN6JcKv/icon-crown-light.png" width="50" align="middle"> &nbsp;&nbsp;&nbsp;<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=+Proxima+Nova&pause=1000&color=D2C3F97E&width=300&height=30&lines=Hey+egg;Why+is+the+sea+glowing%3F" alt="Typing SVG" align="middle">
+<img src="https://file.garden/akStvObSXmN6JcKv/icon-crown-light.png" width="50" align="middle"> &nbsp;&nbsp;&nbsp;<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=+Proxima+Nova&pause=1000&color=D2C3F97E&width=300&height=30&lines=Hey+egg;Why+is+the+sea+glowing%3F" alt="Typing SVG" align="middle">
 </a>
   <br>
   <br>
   <br>
   
-&emsp;<img src="https://file.garden/akStvObSXmN6JcKv/icon-eye-light.png" width="50" align="middle"> &nbsp;&nbsp;&nbsp; <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=+Proxima+Nova&pause=1000&color=A6CAFA92&width=300&height=30&lines=%3F%3F;%3F%3F%3F%3F%3F" alt="Typing SVG" align="middle"></a>
+  <img src="https://file.garden/akStvObSXmN6JcKv/icon-eye-light.png" width="50" align="middle"> &nbsp;&nbsp;&nbsp; <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=+Proxima+Nova&pause=1000&color=A6CAFA92&width=300&height=30&lines=%3F%3F;%3F%3F%3F%3F%3F" alt="Typing SVG" align="middle"></a>
 </td      
 </p>
 
