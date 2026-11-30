@@ -4,7 +4,7 @@
   <a href="https://pronouns.cc/@Rip_Cat" target="_blank">𝙋𝙧𝙤𝙣𝙤𝙪𝙨.𝙘𝙘</a>󠁳󠁳
   ୨୧  <a href="https://ripcat.atabook.org/" target="_blank">𝘼𝙩𝙖𝙗𝙤𝙤𝙠</a>  ୨୧  <a href="https://decomytree.net/t/NHdJyw" target="_blank">𝘿𝙚𝙘𝙤 𝙢𝙮 𝙩𝙧𝙚𝙚</a> 
 <div align="left"> 
-<img src="https://i.pinimg.com/736x/5f/40/e4/5f40e47929406bee10f45343c0274f32.jpg" width="500" align="left">
+<img src="https://i.pinimg.com/736x/5f/40/e4/5f40e47929406bee10f45343c0274f32.jpg" width="450" align="left">
 
 <p align="center">
 ${\color{#BCB8BD}\textsf{Call}}$ ${\color{#BDA5CB}\textsf{me}}$ ${\color{#AE8ED9}\textsf{Ripcat}}$ ${\color{#8D72E7}\textsf{or}}$ ${\color{#5652F5}\textsf{maybe}}$ ${\color{#2C50FF}\textsf{just}}$ ${\color{#0360FF}\textsf{cat✩‧₊˚}}$
