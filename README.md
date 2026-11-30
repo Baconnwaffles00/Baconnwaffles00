@@ -30,7 +30,7 @@ ${\color{#BCB8BD}\textsf{Call}}$ ${\color{#BDA5CB}\textsf{me}}$ ${\color{#AE8ED9
 
 <br clear="left">
 <p align="Left">
-${\small\textsf{\color{#7fd8f0}A\color{#86d0f0}r\color{#8dc8f0}t \color{#a8c0f0}b\color{#b0b8f0}y \color{#c0b0f0}@\color{#c8aaee}t\color{#d0a4ec}r\color{#d8a0e8}a\color{#e09ce2}p\color{#e698d8}q\color{#ea94cf}u\color{#ee90c6}e\color{#f18dbd}e\color{#f48ab5}n\color{#f588ad}o\color{#f586a6}w\color{#f58fb0}e\color{#f58fb0}n \color{#f58fb0}o\color{#f58fb0}n \color{#f58fb0}X}}$ 
+${\tiny\textsf{\color{#7fd8f0}A\color{#86d0f0}r\color{#8dc8f0}t \color{#a8c0f0}b\color{#b0b8f0}y \color{#c0b0f0}@\color{#c8aaee}t\color{#d0a4ec}r\color{#d8a0e8}a\color{#e09ce2}p\color{#e698d8}q\color{#ea94cf}u\color{#ee90c6}e\color{#f18dbd}e\color{#f48ab5}n\color{#f588ad}o\color{#f586a6}w\color{#f58fb0}e\color{#f58fb0}n \color{#f58fb0}o\color{#f58fb0}n \color{#f58fb0}X}}$ 
 </p>
 
 <p align="left">
