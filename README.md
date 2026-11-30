@@ -8,8 +8,8 @@
 
 <p align="center">
 ${\color{#BCB8BD}\textsf{Call}}$ ${\color{#BDA5CB}\textsf{me}}$ ${\color{#AE8ED9}\textsf{Ripcat}}$ ${\color{#8D72E7}\textsf{or}}$ ${\color{#5652F5}\textsf{maybe}}$ ${\color{#2C50FF}\textsf{just}}$ ${\color{#0360FF}\textsf{cat✩‧₊˚}}$
-   
-  
+
+
   <br>
   <br>
   
@@ -29,7 +29,9 @@ ${\color{#BCB8BD}\textsf{Call}}$ ${\color{#BDA5CB}\textsf{me}}$ ${\color{#AE8ED9
 </p>
 
 <br clear="left">
-
+<p align="Left">
+${\small\textsf{\color{#7fd8f0}A\color{#86d0f0}r\color{#8dc8f0}t \color{#a8c0f0}b\color{#b0b8f0}y \color{#c0b0f0}@\color{#c8aaee}t\color{#d0a4ec}r\color{#d8a0e8}a\color{#e09ce2}p\color{#e698d8}q\color{#ea94cf}u\color{#ee90c6}e\color{#f18dbd}e\color{#f48ab5}n\color{#f588ad}o\color{#f586a6}w\color{#f58fb0}e\color{#f58fb0}n \color{#f58fb0}o\color{#f58fb0}n \color{#f58fb0}X}}$ 
+</p>
 
 <p align="left">
   <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> &lt;----------wemmbu's corner
