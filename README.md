@@ -1,11 +1,11 @@
-<div align="center"> <img src="https://komarev.com/ghpvc/?username=Baconnwaffles00&label=Visitor&color=b86cbd&style=plastic&base=1000" />
-<img src="https://img.shields.io/github/followers/Baconnwaffles00?style=plastic&color=7c59aa&labelColor=4c3b60&label=Follower" alt="GitHub followers">
-
+<div align="center"> <img src="https://komarev.com/ghpvc/?username=Baconnwaffles00&label=Visitor&color=7a70b8&style=plastic&base=1000" />
+<img src="https://img.shields.io/github/followers/Baconnwaffles00?style=plastic&color=5b86b8&labelColor=555555&label=Follower" alt="GitHub followers">
+<br>
   <a href="https://pronouns.cc/@Rip_Cat" target="_blank">𝙋𝙧𝙤𝙣𝙤𝙪𝙨.𝙘𝙘</a>󠁳󠁳
  ${\color{#AED7ED}\textsf{୨୧}}$ <a href="https://ripcat.atabook.org/" target="_blank">𝘼𝙩𝙖𝙗𝙤𝙤𝙠</a> ${\color{#989BBE}\textsf{୨୧}}$  <a href="https://decomytree.net/t/NHdJyw" target="_blank">𝘿𝙚𝙘𝙤 𝙢𝙮 𝙩𝙧𝙚𝙚</a> 
 <div align="left"> 
 <img src="https://i.pinimg.com/736x/5f/40/e4/5f40e47929406bee10f45343c0274f32.jpg" width="450" align="left">
-
+<br>
 <p align="center">
 ${\color{#a89fd0}\textsf{C}\color{#a7a1d0}\textsf{a}\color{#a6a2d1}\textsf{l}\color{#a6a4d1}\textsf{l}}$ ${\color{#a5a5d1}\textsf{m}\color{#a4a7d2}\textsf{e}}$ ${\color{#a3a8d2}\textsf{R}\color{#a3aad3}\textsf{i}\color{#a2abd3}\textsf{p}\color{#a1add3}\textsf{c}\color{#a0afd4}\textsf{a}\color{#a0b0d4}\textsf{t}}$ ${\color{#9fb2d4}\textsf{o}\color{#9eb3d5}\textsf{r}}$ ${\color{#9db5d5}\textsf{m}\color{#9db6d5}\textsf{a}\color{#9cb8d6}\textsf{y}\color{#9bbad6}\textsf{b}\color{#9abbd6}\textsf{e}}$ ${\color{#9abdd7}\textsf{j}\color{#99bed7}\textsf{u}\color{#98c0d8}\textsf{s}\color{#97c1d8}\textsf{t}}$ ${\color{#97c3d8}\textsf{c}\color{#96c4d9}\textsf{a}\color{#95c6d9}\textsf{t}\text{✩‧₊˚}}$
   <br>
