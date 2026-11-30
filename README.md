@@ -35,7 +35,7 @@ ${\tiny\textsf{\color{#a89fd0}A\color{#a7a1d0}r\color{#a6a3d1}t\ \color{#a5a5d1}
  <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu_corner_pastel_gradient.png" height="16" align="middle">
 
 <p align="Left">
-  <video src="https://v1.pinimg.com/videos/iht/expMp4/a5/70/df/a570dff9d34d0260a1e08c20b7743973_720w.mp4" width="400" controls muted loop></video>
+  <video src="https://file.garden/akStvObSXmN6JcKv/Yuki_Isaac_ssspin.io_1796006643-ezgif.com-video-to-gif-converter.mp4" width="400" controls muted loop></video>
 </p>
    <div align="Center">
   <img src="https://file.garden/akStvObSXmN6JcKv/f39bdff2e271cd7031ee1c452404c56f741b6b51.gifv" width="50" align="middle">
