@@ -38,8 +38,7 @@ ${\tiny\textsf{\color{#a89fd0}A\color{#a7a1d0}r\color{#a6a3d1}t\ \color{#a5a5d1}
 
 ${\Large\color{#a89fd0}\textsf{M}\color{#a6a3d1}\textsf{e}}$ ${\Large\color{#a5a6d2}\textsf{a}\color{#a3aad2}\textsf{n}\color{#a1add3}\textsf{d}}$ ${\Large\color{#9fb1d4}\textsf{m}\color{#9eb4d5}\textsf{y}}$ ${\Large\color{#9cb8d6}\textsf{b}\color{#9abbd7}\textsf{u}\color{#98bfd7}\textsf{d}\color{#97c2d8}\textsf{d}\color{#95c6d9}\textsf{y}}$ ${\Large\color{#95c6d9}\text{＾＿＾}}$ &emsp;&emsp;&emsp;&emsp;&emsp;
 
-</div>
-${\Large\color{#a89fd0}\textsf{M}\color{#a6a3d1}\textsf{e}}$ ${\Large\color{#a5a6d2}\textsf{a}\color{#a3aad2}\textsf{n}\color{#a1add3}\textsf{d}}$ ${\Large\color{#9fb1d4}\textsf{m}\color{#9eb4d5}\textsf{y}}$ ${\Large\color{#9cb8d6}\textsf{b}\color{#9abbd7}\textsf{u}\color{#98bfd7}\textsf{d}\color{#97c2d8}\textsf{d}\color{#95c6d9}\textsf{y}}$ ${\Large\color{#95c6d9}\text{＾＿＾}}$ &emsp;&emsp;&emsp;&emsp;&emsp;
+
 
 </div>
    <div align="Center">
