@@ -32,7 +32,7 @@ ${\color{#a89fd0}\textsf{C}\color{#a7a1d0}\textsf{a}\color{#a6a2d1}\textsf{l}\co
 ${\tiny\textsf{\color{#a89fd0}A\color{#a7a1d0}r\color{#a6a3d1}t\ \color{#a5a5d1}b\color{#a4a6d2}y\ \color{#a3a8d2}@\color{#a3aad3}t\color{#a2acd3}r\color{#a1aed3}a\color{#a0b0d4}p\color{#9fb2d4}q\color{#9eb3d5}u\color{#9db5d5}e\color{#9cb7d6}e\color{#9bb9d6}n\color{#9abbd6}o\color{#9abdd7}w\color{#99bfd7}e\color{#98c0d8}n\ \color{#97c2d8}o\color{#96c4d9}n\ \color{#95c6d9}X}}$
 
 <p align="left">
-  <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> &lt;----------wemmbu's corner
+  <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> &lt;----------wemmbu's corner   ${\color{#D2C3F9}\textsf{15+}}$
 </p>
 <div align="Center">
 wip
