@@ -20,13 +20,13 @@ ${\color{#a89fd0}\textsf{C}\color{#a7a1d0}\textsf{a}\color{#a6a2d1}\textsf{l}\co
     <br>
     <br>
 <p align="Down">
-    <img src="https://file.garden/akStvObSXmN6JcKv/icon-crown-light.png" width="50" align="middle"> &nbsp;&nbsp;&nbsp;<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=+Proxima+Nova&pause=1000&color=D2C3F97E&width=300&height=30&lines=Hey+egg;Why+is+the+sea+glowing%3F" alt="Typing SVG" align="middle">
+   &emsp;&emsp; <img src="https://file.garden/akStvObSXmN6JcKv/icon-crown-light.png" width="50" align="middle"> &nbsp;&nbsp;&nbsp;<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=+Proxima+Nova&pause=1000&color=D2C3F97E&width=300&height=30&lines=Hey+egg;Why+is+the+sea+glowing%3F" alt="Typing SVG" align="middle">
 </a>
   <br>
   <br>
   <br>
   
- <img src="https://file.garden/akStvObSXmN6JcKv/icon-eye-light.png" width="50" align="middle"> &nbsp;&nbsp;&nbsp; <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=+Proxima+Nova&pause=1000&color=A6CAFA92&width=300&height=30&lines=%3F%3F;%3F%3F%3F%3F%3F" alt="Typing SVG" align="middle"></a>
+&emsp;&emsp; <img src="https://file.garden/akStvObSXmN6JcKv/icon-eye-light.png" width="50" align="middle"> &nbsp;&nbsp;&nbsp; <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=+Proxima+Nova&pause=1000&color=A6CAFA92&width=300&height=30&lines=%3F%3F;%3F%3F%3F%3F%3F" alt="Typing SVG" align="middle"></a>
 </td      
 </p>
 
@@ -37,7 +37,7 @@ ${\tiny\textsf{\color{#a89fd0}A\color{#a7a1d0}r\color{#a6a3d1}t\ \color{#a5a5d1}
   <br>
   ${\color{#a89fd0}\textsf{u}\color{#a7a1d0}\textsf{s}\color{#a6a3d1}\textsf{u}\color{#a5a5d1}\textsf{a}\color{#a4a7d2}\textsf{l}\color{#a3a9d2}\textsf{l}\color{#a2abd3}\textsf{y}}$ ${\color{#a1add3}\textsf{a}\color{#a0afd4}\textsf{f}\color{#9fb1d4}\textsf{k}}$ ${\color{#9eb4d5}\text{.✦ ݁˖}\color{#9db6d5}\textsf{c}\color{#9cb8d6}\textsf{+}\color{#9bbad6}\textsf{h}}$ ${\color{#9abcd7}\textsf{f}\color{#99bed7}\textsf{r}\color{#98c0d8}\textsf{e}\color{#97c2d8}\textsf{e}\color{#96c4d9}\textsf{l}\color{#95c6d9}\textsf{y}}$
 <div align="left">
- <sup><sup><sup><sup><sup><sup><sup><sup><img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="90" align="middle"> <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu_corner_pastel_gradient.png" height="16" align="middle"></sup></sup></sup></sup>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="https://file.garden/akStvObSXmN6JcKv/Yuki_Isaac_ssspin.io_1796006643-ezgif.com-video-to-gif-converter.gif" width="350">
+ <sup><sup><sup><sup><sup><sup><sup><sup><img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="90" align="middle"> <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu_corner_pastel_gradient.png" height="16" align="middle"></sup></sup></sup></sup>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="https://file.garden/akStvObSXmN6JcKv/Yuki_Isaac_ssspin.io_1796006643-ezgif.com-video-to-gif-converter.gif" width="350">
 </div>
 <div align="right">
   <img src="https://file.garden/akStvObSXmN6JcKv/me_and_my_buddy.svg" width="300">&emsp;&emsp;
