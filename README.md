@@ -8,13 +8,13 @@
 <img src="https://file.garden/akStvObSXmN6JcKv/pastel-art-palette.png" width="450" align="left">
 <br>
 <p align="center">
-${\color{#a89fd0}\textsf{C}\color{#a7a1d0}\textsf{a}\color{#a6a2d1}\textsf{l}\color{#a6a4d1}\textsf{l}}$ ${\color{#a5a5d1}\textsf{m}\color{#a4a7d2}\textsf{e}}$ ${\color{#a3a8d2}\textsf{R}\color{#a3aad3}\textsf{i}\color{#a2abd3}\textsf{p}\color{#a1add3}\textsf{c}\color{#a0afd4}\textsf{a}\color{#a0b0d4}\textsf{t}}$ ${\color{#9fb2d4}\textsf{o}\color{#9eb3d5}\textsf{r}}$ ${\color{#9db5d5}\textsf{m}\color{#9db6d5}\textsf{a}\color{#9cb8d6}\textsf{y}\color{#9bbad6}\textsf{b}\color{#9abbd6}\textsf{e}}$ ${\color{#9abdd7}\textsf{j}\color{#99bed7}\textsf{u}\color{#98c0d8}\textsf{s}\color{#97c1d8}\textsf{t}}$ ${\color{#97c3d8}\textsf{c}\color{#96c4d9}\textsf{a}\color{#95c6d9}\textsf{t}\text{✩‧₊˚}}$
+${\Large\color{#a89fd0}\textsf{C}\color{#a7a1d0}\textsf{a}\color{#a6a2d1}\textsf{l}\color{#a6a4d1}\textsf{l}}$ ${\Large\color{#a5a5d1}\textsf{m}\color{#a4a7d2}\textsf{e}}$ ${\Large\color{#a3a8d2}\textsf{R}\color{#a3aad3}\textsf{i}\color{#a2abd3}\textsf{p}\color{#a1add3}\textsf{c}\color{#a0afd4}\textsf{a}\color{#a0b0d4}\textsf{t}}$ ${\Large\color{#9fb2d4}\textsf{o}\color{#9eb3d5}\textsf{r}}$ ${\Large\color{#9db5d5}\textsf{m}\color{#9db6d5}\textsf{a}\color{#9cb8d6}\textsf{y}\color{#9bbad6}\textsf{b}\color{#9abbd6}\textsf{e}}$ ${\Large\color{#9abdd7}\textsf{j}\color{#99bed7}\textsf{u}\color{#98c0d8}\textsf{s}\color{#97c1d8}\textsf{t}}$ ${\Large\color{#97c3d8}\textsf{c}\color{#96c4d9}\textsf{a}\color{#95c6d9}\textsf{t}\text{✩‧₊˚}}$
   <br>
   <br>
   
   
   <td>      
-  ${\color{#D2C3F9}\textsf{15+}}$
+  ${\Large\color{#D2C3F9}\textsf{15+}}$
 <br>
 <br>
     <br>
