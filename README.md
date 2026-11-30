@@ -28,8 +28,7 @@ ${\color{#7181c8}\textsf{C}\color{#7686ca}\textsf{a}\color{#7c8bcd}\textsf{l}\co
 
 <br clear="left">
 <p align="Left">
-${\tiny\textsf{\color{#C3A6E8}A\color{#C0AAE8}r\color{#BDAEE9}t \color{#B8B6EA}b\color{#B5BAEB}y \color{#B2BEEB}@\color{#AEC4EC}t\color{#ABC8EC}r\color{#A8CCED}a\color{#A5D0ED}p\color{#A2D4EE}q\color{#9FD8EE}u\color{#9CDCEF}e\color{#99E0EF}e\color{#96E3F0}n\color{#93E6F0}o\color{#90E9F1}w\color{#8DECF1}e\color{#8AEFF2}n \color{#87F1F2}o\color{#84F3F3}n \color{#81F5F3}X}}$
-</p>
+${\tiny\textsf{\color{#7181c8}A\color{#7787cb}r\color{#7d8dce}t\ \color{#8f98d3}b\color{#a0a3d8}y\ \color{#ababdc}@\color{#a9b5e3}t\color{#a8bfea}r\color{#b0c8ee}a\color{#b7d3f4}p\color{#c8d0f0}q\color{#d9cdee}u\color{#e6ceee}e\color{#f1cfed}e\color{#e6cfee}n\color{#d3cfef}o\color{#bfd0f1}w\color{#b7d3f4}e\color{#a8bfea}n\ \color{#a0a3d8}o\color{#8f98d3}n\ \color{#7181c8}X}}$
 
 <p align="left">
   <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> &lt;----------wemmbu's corner
