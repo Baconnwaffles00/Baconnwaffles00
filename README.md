@@ -35,9 +35,9 @@ ${\tiny\textsf{\color{#a89fd0}A\color{#a7a1d0}r\color{#a6a3d1}t\ \color{#a5a5d1}
   <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="90" align="middle"> <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu_corner_pastel_gradient.png" height="16" align="center">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="https://file.garden/akStvObSXmN6JcKv/Yuki_Isaac_ssspin.io_1796006643-ezgif.com-video-to-gif-converter.gif" width="350">
 </div>
 <div align="right">
+  <img src="https://file.garden/akStvObSXmN6JcKv/me_and_my_buddy.svg">
+</div>
 
-${\Large\color{#a89fd0}\textsf{M}\color{#a6a3d1}\textsf{e}}$ ${\Large\color{#a5a6d2}\textsf{a}\color{#a3aad2}\textsf{n}\color{#a1add3}\textsf{d}}$ ${\Large\color{#9fb1d4}\textsf{m}\color{#9eb4d5}\textsf{y}}$ ${\Large\color{#9cb8d6}\textsf{b}\color{#9abbd7}\textsf{u}\color{#98bfd7}\textsf{d}\color{#97c2d8}\textsf{d}\color{#95c6d9}\textsf{y}}$ ${\Large\color{#95c6d9}\text{＾＿＾}}$ &emsp;&emsp;&emsp;&emsp;&emsp;
-${\raisebox{15px}{\Large\color{#a89fd0}\textsf{M}\color{#a6a3d1}\textsf{e}}}$
 
 
 </div>
