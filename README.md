@@ -33,6 +33,8 @@ ${\tiny\textsf{\color{#a89fd0}A\color{#a7a1d0}r\color{#a6a3d1}t\ \color{#a5a5d1}
 
 <p align="left">
  <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu_corner_pastel_gradient.png" height="16" align="middle">
+   <div align="Center">
+  <img src="https://file.garden/akStvObSXmN6JcKv/icon-crown-light.png" width="50" align="middle">
 </p>
 <div align="Center">
 wip
