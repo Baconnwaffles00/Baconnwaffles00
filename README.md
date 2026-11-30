@@ -65,7 +65,7 @@ ${\tiny\textsf{\color{#a89fd0}A\color{#a7a1d0}r\color{#a6a3d1}t\ \color{#a5a5d1}
   <img src="https://file.garden/akStvObSXmN6JcKv/f39bdff2e271cd7031ee1c452404c56f741b6b51.gifv" width="50" align="middle">
 </p>
 <div align="Center">
-wip
+${\color{#a89fd0}\text{(}\color{#a4a7d2}\text{✿}\color{#a0afd4}\text{◠}\color{#9db6d5}\text{ᴗ}\color{#99bed7}\text{◠}\color{#95c6d9}\text{)}}$
 <details>
   <summary style="display: inline-block; cursor: pointer;">${\color{#a89fd0}\textsf{C}\color{#a6a4d1}\textsf{l}\color{#a4a9d2}\textsf{i}\color{#a1aed3}\textsf{c}\color{#9fb2d4}\textsf{k}}$ ${\color{#9db6d5}\textsf{h}\color{#9bbad6}\textsf{e}\color{#99bed7}\textsf{r}\color{#97c2d8}\textsf{e}}$ ${\color{#95c6d9}\textsf{:]}}$</summary>
  
