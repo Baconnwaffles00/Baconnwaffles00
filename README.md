@@ -32,10 +32,13 @@ ${\color{#a89fd0}\textsf{C}\color{#a7a1d0}\textsf{a}\color{#a6a2d1}\textsf{l}\co
 ${\tiny\textsf{\color{#a89fd0}A\color{#a7a1d0}r\color{#a6a3d1}t\ \color{#a5a5d1}b\color{#a4a6d2}y\ \color{#a3a8d2}@\color{#a3aad3}t\color{#a2acd3}r\color{#a1aed3}a\color{#a0b0d4}p\color{#9fb2d4}q\color{#9eb3d5}u\color{#9db5d5}e\color{#9cb7d6}e\color{#9bb9d6}n\color{#9abbd6}o\color{#9abdd7}w\color{#99bfd7}e\color{#98c0d8}n\ \color{#97c2d8}o\color{#96c4d9}n\ \color{#95c6d9}X}}$
 
 <div align="left">
- <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu_corner_pastel_gradient.png" height="16" align="center">&emsp;&emsp;&emsp;&emsp; &emsp;&emsp;<img src="https://file.garden/akStvObSXmN6JcKv/Yuki_Isaac_ssspin.io_1796006643-ezgif.com-video-to-gif-converter.gif" width="350">
+  <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu-silly.gif" width="167" align="middle"> <img src="https://file.garden/akStvObSXmN6JcKv/wemmbu_corner_pastel_gradient.png" height="16" align="center">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="https://file.garden/akStvObSXmN6JcKv/Yuki_Isaac_ssspin.io_1796006643-ezgif.com-video-to-gif-converter.gif" width="350">
 </div>
 <div align="right">
 
+${\Large\color{#a89fd0}\textsf{M}\color{#a6a3d1}\textsf{e}}$ ${\Large\color{#a5a6d2}\textsf{a}\color{#a3aad2}\textsf{n}\color{#a1add3}\textsf{d}}$ ${\Large\color{#9fb1d4}\textsf{m}\color{#9eb4d5}\textsf{y}}$ ${\Large\color{#9cb8d6}\textsf{b}\color{#9abbd7}\textsf{u}\color{#98bfd7}\textsf{d}\color{#97c2d8}\textsf{d}\color{#95c6d9}\textsf{y}}$ ${\Large\color{#95c6d9}\text{＾＿＾}}$ &emsp;&emsp;&emsp;&emsp;&emsp;
+
+</div>
 ${\Large\color{#a89fd0}\textsf{M}\color{#a6a3d1}\textsf{e}}$ ${\Large\color{#a5a6d2}\textsf{a}\color{#a3aad2}\textsf{n}\color{#a1add3}\textsf{d}}$ ${\Large\color{#9fb1d4}\textsf{m}\color{#9eb4d5}\textsf{y}}$ ${\Large\color{#9cb8d6}\textsf{b}\color{#9abbd7}\textsf{u}\color{#98bfd7}\textsf{d}\color{#97c2d8}\textsf{d}\color{#95c6d9}\textsf{y}}$ ${\Large\color{#95c6d9}\text{＾＿＾}}$ &emsp;&emsp;&emsp;&emsp;&emsp;
 
 </div>
