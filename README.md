@@ -36,7 +36,7 @@ ${\tiny\textsf{\color{#7181c8}A\color{#7787cb}r\color{#7d8dce}t\ \color{#8f98d3}
 <div align="Center">
 wip
 <details>
-  <summary style="display: inline-block; cursor: pointer;">Click here :] </summary>
+  <summary style="display: inline-block; cursor: pointer;">Click here :]  ${\color{#D2C3F9}\textsf{15+}}$ </summary>
  
 
 <br>
