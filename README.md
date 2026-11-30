@@ -2,7 +2,7 @@
 <img src="https://img.shields.io/github/followers/Baconnwaffles00?style=plastic&color=7c59aa&labelColor=4c3b60&label=Follower" alt="GitHub followers">
 
   <a href="https://pronouns.cc/@Rip_Cat" target="_blank">𝙋𝙧𝙤𝙣𝙤𝙪𝙨.𝙘𝙘</a>󠁳󠁳
-  ୨୧  <a href="https://ripcat.atabook.org/" target="_blank">𝘼𝙩𝙖𝙗𝙤𝙤𝙠</a>  ୨୧  <a href="https://decomytree.net/t/NHdJyw" target="_blank">𝘿𝙚𝙘𝙤 𝙢𝙮 𝙩𝙧𝙚𝙚</a> 
+ ${\color{#AED7ED}\textsf{୨୧}}$ <a href="https://ripcat.atabook.org/" target="_blank">𝘼𝙩𝙖𝙗𝙤𝙤𝙠</a> ${\color{#989BBE}\textsf{୨୧}}$  <a href="https://decomytree.net/t/NHdJyw" target="_blank">𝘿𝙚𝙘𝙤 𝙢𝙮 𝙩𝙧𝙚𝙚</a> 
 <div align="left"> 
 <img src="https://i.pinimg.com/736x/5f/40/e4/5f40e47929406bee10f45343c0274f32.jpg" width="450" align="left">
 
