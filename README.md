@@ -86,3 +86,29 @@ ${\color{#a89fd0}\text{(}\color{#a4a7d2}\text{✿}\color{#a0afd4}\text{◠}\colo
 ㅤ[@W3mmby](https://github.com/W3mmby)ㅤ [@fl0wtives](https://github.com/fl0wtives) <------ Also me
 
 
+
+<div align="Center">
+  <details>
+  <summary style="display: inline-block; cursor: pointer;">${\color{#a89fd0}\textsf{C}\color{#a6a4d1}\textsf{l}\color{#a4a9d2}\textsf{i}\color{#a1aed3}\textsf{c}\color{#9fb2d4}\textsf{k}}$ ${\color{#9db6d5}\textsf{h}\color{#9bbad6}\textsf{e}\color{#99bed7}\textsf{r}\color{#97c2d8}\textsf{e}}$ ${\color{#95c6d9}\textsf{:]}}$</summary>
+
+<br>
+
+| ${\color{#a89fd0}\textsf{Tên}}$ | ${\color{#9fb1d4}\textsf{GitHub}}$ | ${\color{#95c6d9}\textsf{Ghi chú}}$ |
+|:---:|:---:|:---:|
+| Rein | [CreamySoda10](https://github.com/CreamySoda10) | my bae<3 |
+| Ái | [itsKassie](https://github.com/itsKassie) | gay |
+| Senji | [J1NIES3NJI](https://github.com/J1NIES3NJI) | Cool Guys |
+| Kei | [Kesley-nya](https://github.com/Kesley-nya) | Cool Guys |
+| Jay | [1V-HATER](https://github.com/1V-HATER) | Cool Guys |
+| Fei | [100bottlesofglue](https://github.com/100bottlesofglue) | Cool Guys |
+| Ken | [velsorianeveth](https://github.com/velsorianeveth) | Cool Guys |
+| Ji | [Mosttima](https://github.com/Mosttima) | Cool Guys |
+| Rain | [itrappedfan](https://github.com/itrappedfan) | Cool Guys |
+| @W3mmby | [W3mmby](https://github.com/W3mmby) | Also me |
+| @fl0wtives | [fl0wtives](https://github.com/fl0wtives) | Also me |
+
+  </details>
+</div>
+
+
+
