@@ -3,7 +3,7 @@
 <br>
   
   <a href="https://pronouns.cc/@Rip_Cat" target="_blank">𝙋𝙧𝙤𝙣𝙤𝙪𝙨.𝙘𝙘</a>󠁳󠁳
- ${\color{#AED7ED}\textsf{୨୧}}$ <a href="https://ripcat.atabook.org/" target="_blank">𝘼𝙩𝙖𝙗𝙤𝙤𝙠</a>${\color{#989BBE}\textsf{୨୧}}$ <a href="https://decomytree.net/t/NHdJyw" target="_blank">𝘿𝙚𝙘𝙤 𝙢𝙮 𝙩𝙧𝙚𝙚</a> 
+ ${\color{#AED7ED}\textsf{୨୧}}$ ${\color{#989BBE}\textsf{୨୧}}$  <a href="https://ripcat.atabook.org/" target="_blank">𝘼𝙩𝙖𝙗𝙤𝙤𝙠</a>
 <div align="left"> 
 <img src="https://file.garden/akStvObSXmN6JcKv/pastel-art-palette.png" width="450" align="left">
 <br>
