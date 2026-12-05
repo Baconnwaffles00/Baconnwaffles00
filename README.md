@@ -83,7 +83,7 @@ ${\color{#a89fd0}\text{(}\color{#a4a7d2}\text{✿}\color{#a0afd4}\text{◠}\colo
  [ Senji ](https://github.com/J1NIES3NJI)ㅤ [Kei](https://github.com/Kesley-nya)ㅤ[Jay](https://github.com/1V-HATER)ㅤ[Fei](https://github.com/100bottlesofglue)ㅤ[Ken](https://github.com/velsorianeveth)ㅤ[Ji](https://github.com/Mosttima)ㅤ[Rain](https://github.com/itrappedfan)ㅤCool Guys
 
  <br>ㅤ
-ㅤ[@W3mmby](https://github.com/W3mmby)ㅤ [@fl0wtives](https://github.com/fl0wtives) <------ Also me
+ㅤ[@W3mmby](https://github.com/W3mmby)ㅤ [@fl0wtives](https://github.com/fl0wtives) <------ Also me.
 
 
 
