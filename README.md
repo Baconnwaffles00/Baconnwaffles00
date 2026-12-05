@@ -3,8 +3,8 @@
 <br>
   
   <a href="https://pronouns.cc/@Rip_Cat" target="_blank">𝙋𝙧𝙤𝙣𝙤𝙪𝙨.𝙘𝙘</a>󠁳󠁳
- ${\color{#AED7ED}\textsf{୨୧}}$ ${\color{#989BBE}\textsf{୨୧}}$  <a href="https://ripcat.atabook.org/" target="_blank">𝘼𝙩𝙖𝙗𝙤𝙤𝙠</a>
-<div align="left"> 
+ ${\color{#AED7ED}\textsf{୨୧}}$ <a href="https://ripcat.atabook.org/" target="_blank">𝘼𝙩𝙖𝙗𝙤𝙤𝙠</a>  ${\color{#989BBE}\textsf{୨୧}}$ 
+<div align="left">  
 <img src="https://file.garden/akStvObSXmN6JcKv/pastel-art-palette.png" width="450" align="left">
 <br>
 <p align="center">
